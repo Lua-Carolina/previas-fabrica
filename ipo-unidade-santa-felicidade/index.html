@@ -20,6 +20,7 @@
             tealclinic: {
               50: '#f0fdfa',
               100: '#ccfbf1',
+              500: '#14b8a6',
               700: '#0f766e',
               800: '#115e59',
               900: '#134e4a',
@@ -32,8 +33,8 @@
 </head>
 <body class="bg-white text-slate-800 antialiased selection:bg-tealclinic-100 selection:text-tealclinic-900">
   <!-- Topo minimalista -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-lg border-b border-slate-100/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
       <a href="#" class="font-display font-extrabold text-slate-900 text-base sm:text-lg tracking-tight">
         IPO <span class="text-tealclinic-700 font-semibold">Unidade Santa Felicidade</span>
       </a>
@@ -46,27 +47,30 @@
   </header>
 
   <main>
-    <!-- Hero -->
-    <section class="bg-gradient-to-b from-tealclinic-50/70 via-white to-white pt-14 pb-16 sm:pt-20 sm:pb-24">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+    <!-- Hero com imagem -->
+    <section class="relative overflow-hidden bg-slate-900">
+      <img src="../assets/clinica.jpg" alt="Estrutura de atendimento clínico em saúde"
+           class="absolute inset-0 w-full h-full object-cover object-center opacity-45" />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-tealclinic-900/80 to-slate-900/45"></div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-20 sm:py-28 lg:py-32">
         <div class="max-w-2xl">
-          <span class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-tealclinic-700 bg-tealclinic-100/80 px-3 py-1 rounded-full mb-5">
-            Atendimento em Saúde • Curitiba
+          <span class="inline-flex items-center text-xs font-semibold uppercase tracking-widest text-tealclinic-100 bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-1.5 rounded-full mb-6">
+            Saúde • Santa Felicidade, Curitiba
           </span>
-          <h1 class="font-display text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            Cuidado em saúde com confiança e facilidade de acesso em Santa Felicidade.
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1]">
+            Cuidado em saúde com confiança e fácil acesso em Santa Felicidade.
           </h1>
-          <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">
-            A <strong class="text-slate-900 font-semibold">IPO Unidade Santa Felicidade</strong> oferece atendimento clínico em Curitiba com agendamento prático direto pelo WhatsApp.
+          <p class="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed">
+            A <strong class="text-white font-semibold">IPO Unidade Santa Felicidade</strong> oferece atendimento clínico em Curitiba com agendamento prático direto pelo WhatsApp.
           </p>
-          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <div class="mt-8 flex flex-col sm:flex-row gap-3.5">
             <a href="https://wa.me/554130165266" target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center justify-center gap-2.5 bg-tealclinic-700 hover:bg-tealclinic-800 text-white font-semibold px-7 py-4 rounded-xl shadow-md shadow-tealclinic-700/20 transition text-base">
+               class="inline-flex items-center justify-center gap-2.5 bg-tealclinic-500 hover:bg-tealclinic-700 text-white font-semibold px-7 py-4 rounded-xl shadow-lg shadow-tealclinic-900/30 transition text-base">
               Agendar consulta pelo WhatsApp
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
             </a>
             <a href="#contato"
-               class="inline-flex items-center justify-center bg-white hover:bg-slate-50 text-slate-700 font-semibold px-6 py-4 rounded-xl border border-slate-200 transition text-base">
+               class="inline-flex items-center justify-center bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-semibold px-6 py-4 rounded-xl border border-white/25 transition text-base">
               Ver localização
             </a>
           </div>
@@ -74,49 +78,87 @@
       </div>
     </section>
 
-    <!-- Especialidades -->
-    <section id="especialidades" class="py-16 sm:py-20 border-t border-slate-100">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6">
-        <div class="max-w-xl mb-10">
-          <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900">Especialidades da Área</h2>
-          <p class="mt-2 text-slate-600 text-sm sm:text-base">Atendimento clínico focado em diagnóstico, prevenção e bem-estar do paciente.</p>
+    <!-- Apresentação do Espaço -->
+    <section class="py-16 sm:py-24 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6">
+            <div class="relative rounded-3xl overflow-hidden shadow-xl shadow-slate-200/80 border border-slate-100">
+              <img src="../assets/clinica.jpg" alt="Atendimento IPO Unidade Santa Felicidade"
+                   class="w-full h-72 sm:h-96 object-cover" />
+              <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md rounded-2xl p-4 shadow-sm">
+                <p class="text-xs font-semibold uppercase tracking-wider text-tealclinic-700">Santa Felicidade • Curitiba</p>
+                <p class="text-sm font-medium text-slate-800 mt-0.5">Rua Neuraci Neves do Nascimento, 30</p>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-6 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-tealclinic-700">Atendimento Clínico</span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-slate-900 leading-tight">
+              Acolhimento, organização e cuidado próximo da sua rotina.
+            </h2>
+            <p class="text-slate-600 text-base leading-relaxed">
+              Localizada em Santa Felicidade, a unidade facilita o acesso a consultas, exames e orientações em saúde com atendimento rápido pelo WhatsApp.
+            </p>
+            <div class="pt-2">
+              <a href="https://wa.me/554130165266" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 text-tealclinic-700 hover:text-tealclinic-900 font-semibold text-sm sm:text-base group">
+                Falar com a unidade pelo WhatsApp
+                <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+              </a>
+            </div>
+          </div>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50">
-            <h3 class="font-display font-bold text-slate-900 text-lg">Consultas Médicas</h3>
-            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Avaliação clínica cuidadosa para diagnóstico e orientação personalizada.</p>
+      </div>
+    </section>
+
+    <!-- Especialidades -->
+    <section id="especialidades" class="py-16 sm:py-24 bg-slate-50/80 border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-xl mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-tealclinic-700">Especialidades</span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-slate-900 mt-2">Cuidados em Saúde</h2>
+          <p class="mt-3 text-slate-600 text-sm sm:text-base">Atendimento voltado ao diagnóstico, prevenção e bem-estar do paciente.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-7 rounded-2xl bg-white border border-slate-100 shadow-sm hover:shadow-md hover:border-tealclinic-200 transition">
+            <h3 class="font-display font-bold text-slate-900 text-xl">Consultas Médicas</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">Avaliação clínica atenciosa para diagnóstico seguro e orientação individualizada.</p>
           </div>
-          <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50">
-            <h3 class="font-display font-bold text-slate-900 text-lg">Exames e Acompanhamento</h3>
-            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Suporte contínuo para acompanhar a evolução de cada tratamento com segurança.</p>
+          <div class="p-7 rounded-2xl bg-white border border-slate-100 shadow-sm hover:shadow-md hover:border-tealclinic-200 transition">
+            <h3 class="font-display font-bold text-slate-900 text-xl">Exames e Acompanhamento</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">Suporte contínuo para acompanhar a evolução de cada paciente com segurança.</p>
           </div>
-          <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50">
-            <h3 class="font-display font-bold text-slate-900 text-lg">Agendamento Simplificado</h3>
-            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Atendimento ágil via WhatsApp para informações e marcação de horários.</p>
+          <div class="p-7 rounded-2xl bg-white border border-slate-100 shadow-sm hover:shadow-md hover:border-tealclinic-200 transition">
+            <h3 class="font-display font-bold text-slate-900 text-xl">Agendamento Prático</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">Canal direto pelo WhatsApp para esclarecer dúvidas e marcar horários.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Localização e Contato -->
-    <section id="contato" class="py-16 bg-slate-50 border-t border-slate-100">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6">
-        <div class="bg-white rounded-3xl border border-slate-200/80 p-7 sm:p-10 shadow-sm flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+    <section id="contato" class="py-16 sm:py-24 bg-white border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="rounded-3xl bg-gradient-to-br from-tealclinic-900 to-slate-900 p-8 sm:p-12 text-white shadow-xl flex flex-col md:flex-row md:items-center md:justify-between gap-8">
           <div class="space-y-4">
-            <h2 class="font-display text-2xl font-bold text-slate-900">Localização e Contato</h2>
-            <div class="flex items-start gap-3 text-slate-600 text-sm sm:text-base">
-              <svg class="w-5 h-5 text-tealclinic-700 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
-              <span>Rua Neuraci Neves do Nascimento, 30 - Curitiba</span>
-            </div>
-            <div class="flex items-center gap-3 text-slate-600 text-sm sm:text-base">
-              <svg class="w-5 h-5 text-tealclinic-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
-              <span>(41) 3016-5266</span>
+            <span class="text-xs font-semibold uppercase tracking-widest text-tealclinic-100/80">Localização e Contato</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold">IPO Unidade Santa Felicidade</h2>
+            <div class="space-y-3 pt-1 text-slate-200 text-sm sm:text-base">
+              <p class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-tealclinic-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
+                <span>Rua Neuraci Neves do Nascimento, 30 - Curitiba</span>
+              </p>
+              <p class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-tealclinic-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+                <span>(41) 3016-5266</span>
+              </p>
             </div>
           </div>
           <div class="shrink-0">
             <a href="https://wa.me/554130165266" target="_blank" rel="noopener noreferrer"
-               class="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-tealclinic-700 hover:bg-tealclinic-800 text-white font-semibold px-7 py-4 rounded-xl shadow-sm transition">
-              Falar no WhatsApp
+               class="w-full md:w-auto inline-flex items-center justify-center gap-2.5 bg-tealclinic-500 hover:bg-tealclinic-700 text-white font-semibold px-8 py-4 rounded-xl shadow-lg transition text-base">
+              Chamar no WhatsApp
             </a>
           </div>
         </div>
@@ -124,9 +166,9 @@
     </section>
   </main>
 
-  <footer class="py-8 bg-white border-t border-slate-100">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center text-xs text-slate-400">
-      Layout conceitual desenvolvido para IPO Unidade Santa Felicidade
+  <footer class="py-8 bg-slate-50 border-t border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center text-xs text-slate-500 leading-relaxed">
+      Layout conceitual desenvolvido para IPO Unidade Santa Felicidade. Imagens meramente ilustrativas — serão substituídas pelas fotos reais e logotipo da empresa na publicação oficial.
     </div>
   </footer>
 </body>
