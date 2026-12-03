@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TK Centro de Avaliação de Condutores | Curitiba</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            petrol: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-petrol-100 selection:text-petrol-900">
+  <!-- Topo minimalista -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#" class="font-display font-bold text-slate-900 text-sm sm:text-base tracking-tight leading-tight">
+        TK <span class="text-petrol-700">Centro de Avaliação de Condutores</span>
+      </a>
+      <a href="https://wa.me/554132729734" target="_blank" rel="noopener noreferrer"
+         class="shrink-0 inline-flex items-center gap-2 bg-petrol-700 hover:bg-petrol-800 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-full shadow-sm transition">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2C6.506 2 2.025 6.481 2.025 12.006c0 1.763.461 3.485 1.337 5.002L2 22l5.125-1.344a9.95 9.95 0 0 0 4.906 1.281h.004c5.524 0 10.006-4.482 10.006-10.006C22.041 6.481 17.556 2 12.031 2Zm5.838 14.129c-.246.693-1.432 1.325-1.99 1.409-.51.077-1.155.109-1.863-.116-.429-.136-.979-.318-1.685-.622-2.963-1.279-4.898-4.262-5.046-4.459-.147-.197-1.204-1.602-1.204-3.056 0-1.454.762-2.169 1.032-2.464.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.591.837 2.045.911 2.193.074.148.123.32.025.517-.099.197-.148.32-.295.492-.148.172-.31.385-.443.517-.148.148-.301.309-.13.605.172.295.764 1.26 1.641 2.041 1.127 1.005 2.077 1.317 2.373 1.464.295.148.468.123.64-.074.172-.197.738-.862.935-1.157.197-.296.394-.246.665-.148.271.099 1.724.813 2.019.961.296.148.493.222.566.345.074.123.074.714-.172 1.407Z"/></svg>
+        Chamar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="bg-gradient-to-b from-petrol-50/80 via-white to-white pt-14 pb-16 sm:pt-20 sm:pb-24">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl">
+          <span class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-petrol-700 bg-petrol-100 px-3 py-1 rounded-full mb-5">
+            Avaliação de Condutores • Curitiba
+          </span>
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+            Avaliação médica e psicológica para condutores com agilidade.
+          </h1>
+          <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">
+            O <strong class="text-slate-900 font-semibold">TK Centro de Avaliação de Condutores</strong> atende em Curitiba de segunda a sexta-feira, com orientações claras e agendamento direto pelo WhatsApp.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="https://wa.me/554132729734" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2.5 bg-petrol-700 hover:bg-petrol-800 text-white font-semibold px-7 py-4 rounded-xl shadow-md shadow-petrol-700/20 transition text-base">
+              Tirar dúvidas no WhatsApp
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+            </a>
+            <a href="#contato"
+               class="inline-flex items-center justify-center bg-white hover:bg-slate-50 text-slate-700 font-semibold px-6 py-4 rounded-xl border border-slate-200 transition text-base">
+              Ver endereço e horários
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Especialidades -->
+    <section id="especialidades" class="py-16 sm:py-20 border-t border-slate-100">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="max-w-xl mb-10">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900">Especialidades da Área</h2>
+          <p class="mt-2 text-slate-600 text-sm sm:text-base">Atendimento voltado às etapas de avaliação clínica e psicológica para habilitação.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50">
+            <h3 class="font-display font-bold text-slate-900 text-lg">Exame de Aptidão Física e Mental</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Avaliação médica necessária para processos de primeira habilitação, renovação e mudança de categoria.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50">
+            <h3 class="font-display font-bold text-slate-900 text-lg">Avaliação Psicológica</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Atendimento psicológico voltado a candidatos e condutores conforme os requisitos da área.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50/50">
+            <h3 class="font-display font-bold text-slate-900 text-lg">Orientação e Agendamento</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Atendimento organizado para informar documentação e horários disponíveis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localização e Contato -->
+    <section id="contato" class="py-16 bg-slate-50 border-t border-slate-100">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="bg-white rounded-3xl border border-slate-200/80 p-7 sm:p-10 shadow-sm flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+          <div class="space-y-4">
+            <h2 class="font-display text-2xl font-bold text-slate-900">Localização e Horário</h2>
+            <div class="flex items-start gap-3 text-slate-600 text-sm sm:text-base">
+              <svg class="w-5 h-5 text-petrol-700 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
+              <span>Rua Padre Natal Pigato, 126 - Curitiba</span>
+            </div>
+            <div class="flex items-center gap-3 text-slate-600 text-sm sm:text-base">
+              <svg class="w-5 h-5 text-petrol-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+              <span>Segunda a Sexta: 08:00 às 18:00</span>
+            </div>
+            <div class="flex items-center gap-3 text-slate-600 text-sm sm:text-base">
+              <svg class="w-5 h-5 text-petrol-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+              <span>(41) 3272-9734</span>
+            </div>
+          </div>
+          <div class="shrink-0">
+            <a href="https://wa.me/554132729734" target="_blank" rel="noopener noreferrer"
+               class="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-petrol-700 hover:bg-petrol-800 text-white font-semibold px-7 py-4 rounded-xl shadow-sm transition">
+              Falar no WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-8 bg-white border-t border-slate-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center text-xs text-slate-400">
+      Layout conceitual desenvolvido para TK Centro de Avaliação de Condutores
+    </div>
+  </footer>
+</body>
+</html>
